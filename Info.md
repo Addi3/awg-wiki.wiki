@@ -17,4 +17,5 @@
 ## The Moment:
 ![the_moment](https://github.com/user-attachments/assets/94e55d42-e086-4e61-9a9c-f4dc351d6747)
 - The Moment is rumoured to be the most powerful weapon ever (in the mod)!
-- Click `place block` to 'open' the machine, then place a redstone activator (such as a; lever, redstone block) to trigger the device. 
+- Click `place block` to 'open' the machine, then place a redstone activator (such as a; lever, redstone block) to trigger the device.      
+Warning! May cause damage to surrounding area
