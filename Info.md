@@ -6,7 +6,7 @@
 - The item has a 5ish second cool-down after usage and requires the `Artron Cartridge` to be powered!
 ------------
 ## Artron Cartridge:
-![cartridge](https://github.com/user-attachments/assets/08ed65f9-b122-4ad3-bdbb-b81d8a43b27e)
+![artron_cartridge](https://github.com/user-attachments/assets/f306a5b1-5278-429b-91eb-de3947ad044e)
 - The artron cartridge is required as ammo to power most of the weapons in the mod!
 ------------
 ## Unstable Star:
