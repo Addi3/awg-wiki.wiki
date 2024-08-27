@@ -31,7 +31,8 @@
 ------------
 ## Compensation:
 ![compensation](https://github.com/user-attachments/assets/56e31b98-1888-4686-833f-459156fa09b6)
-- Accidently destroy a friends base, then this item is perfect to solve that issue :D
+- Accidently destroy a friends base, then this item is perfect to solve that issue 😄 
+- Read the item description in the inventory!
 
 -----------------
 
